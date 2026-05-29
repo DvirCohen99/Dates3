@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>צ'אט דייטים AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-primary-fixed": "#400015",
+                        "on-tertiary-container": "#4f3e00",
+                        "tertiary": "#735c00",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#ffd9de",
+                        "surface-bright": "#fcf9f8",
+                        "tertiary-container": "#cca830",
+                        "surface-container": "#f0eded",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#241a00",
+                        "primary-fixed-dim": "#ffb2be",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#544245",
+                        "surface-tint": "#984255",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#ffe088",
+                        "outline-variant": "#d9c1c3",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "inverse-on-surface": "#f3f0ef",
+                        "secondary-fixed": "#e7e2d9",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#e7e2d9",
+                        "on-secondary-fixed": "#1d1b16",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e5e2e1",
+                        "surface": "#fcf9f8",
+                        "secondary-fixed-dim": "#cbc6bd",
+                        "primary-container": "#8e3a4d",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "background": "#fcf9f8",
+                        "surface-variant": "#e5e2e1",
+                        "surface-container-low": "#f6f3f2",
+                        "on-surface": "#1c1b1b",
+                        "on-primary-container": "#ffb9c4",
+                        "inverse-primary": "#ffb2be",
+                        "surface-dim": "#dcd9d9",
+                        "on-primary-fixed-variant": "#7a2b3e",
+                        "surface-container-high": "#eae7e7",
+                        "on-background": "#1c1b1b",
+                        "secondary": "#615e57",
+                        "primary": "#702336",
+                        "outline": "#877274",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#67645d",
+                        "on-secondary-fixed-variant": "#494640",
+                        "inverse-surface": "#313030"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "container-max": "1200px",
+                        "base": "8px",
+                        "gutter": "24px"
+                    },
+                    fontFamily: {
+                        "headline-md": ["Heebo"],
+                        "body-lg": ["Heebo"],
+                        "label-sm": ["Heebo"],
+                        "headline-lg": ["Heebo"],
+                        "label-md": ["Heebo"],
+                        "headline-lg-mobile": ["Heebo"],
+                        "headline-xl": ["Heebo"],
+                        "body-md": ["Heebo"]
+                    },
+                    fontSize: {
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'shimmer': 'shimmer 2.5s infinite linear',
+                        'pulse-dot': 'pulse-dot 1.4s infinite ease-in-out both',
+                        'fade-in-up': 'fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+                    },
+                    keyframes: {
+                        'float': {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        'shimmer': {
+                            '0%': { transform: 'translateX(-100%) skewX(-15deg)' },
+                            '100%': { transform: 'translateX(200%) skewX(-15deg)' }
+                        },
+                        'pulse-dot': {
+                            '0%, 80%, 100%': { transform: 'scale(0)', opacity: '0.5' },
+                            '40%': { transform: 'scale(1)', opacity: '1' }
+                        },
+                        'fadeInUp': {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' }
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { 
+            background-color: #fcf9f8; 
+        }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .fill-icon { font-variation-settings: 'FILL' 1; }
+        
+        /* Custom Scrollbar for Chat */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background-color: rgba(0, 0, 0, 0.1); border-radius: 10px; }
+
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom, 1.5rem); }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Sequence Delays */
+        .delay-100 { animation-delay: 100ms; }
+        .delay-300 { animation-delay: 300ms; }
+        .delay-500 { animation-delay: 500ms; }
+        .delay-700 { animation-delay: 700ms; }
+        .delay-900 { animation-delay: 900ms; }
+        .delay-1100 { animation-delay: 1100ms; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased h-screen flex flex-col md:hidden overflow-hidden relative">
+<!-- Decorative glowing orbs in background -->
+<div class="absolute top-0 left-0 w-64 h-64 bg-primary/5 rounded-full mix-blend-multiply filter blur-3xl opacity-60 animate-float" style="animation-duration: 8s;"></div>
+<div class="absolute bottom-1/4 right-0 w-80 h-80 bg-tertiary-container/10 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-float" style="animation-duration: 10s; animation-delay: -2s;"></div>
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-surface/80 backdrop-blur-md flex justify-between items-center px-4 h-16 z-30 border-b border-surface-variant/50">
+<button class="text-on-surface hover:bg-surface-variant/50 transition-colors p-2 rounded-full flex items-center justify-center active:scale-95 duration-100">
+<span class="material-symbols-outlined transform scale-x-[-1]" data-icon="arrow_back">arrow_forward</span>
+</button>
+<h1 class="font-headline-lg-mobile text-[22px] font-bold text-primary tracking-tight">קונסיירז' דייטים</h1>
+<button class="text-on-surface hover:bg-surface-variant/50 transition-colors p-2 rounded-full flex items-center justify-center active:scale-95 duration-100">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</header>
+<!-- Chat Canvas -->
+<main class="flex-1 overflow-y-auto p-4 flex flex-col gap-6 pb-40 z-10 scroll-smooth" id="chat-container">
+<!-- AI Welcome Message -->
+<div class="flex flex-col items-start gap-2 max-w-[85%] opacity-0 animate-fade-in-up delay-100">
+<div class="flex items-center gap-2 mb-1 pl-2">
+<div class="w-7 h-7 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shadow-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase tracking-wider">קונסיירז' דייטים</span>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/30 shadow-sm rounded-2xl rounded-tr-sm px-5 py-4 text-on-surface font-body-md">
+<p class="leading-relaxed">שלום! אני כאן לעזור לכם לתכנן את הערב המושלם. איזה סוג של אווירה אתם מחפשים הלילה?</p>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex flex-col items-end gap-2 max-w-[85%] self-end opacity-0 animate-fade-in-up delay-300">
+<div class="bg-primary text-on-primary shadow-sm rounded-2xl rounded-tl-sm px-5 py-4 font-body-md">
+<p class="leading-relaxed">אנחנו רוצים משהו רומנטי, אולי ארוחת ערב עם נוף יפה. אבל לא עמוס מדי.</p>
+</div>
+</div>
+<!-- AI Suggestion Intro -->
+<div class="flex flex-col items-start gap-2 max-w-[90%] opacity-0 animate-fade-in-up delay-500">
+<div class="flex items-center gap-2 mb-1 pl-2">
+<div class="w-7 h-7 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shadow-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase tracking-wider">קונסיירז' דייטים</span>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/30 shadow-sm rounded-2xl rounded-tr-sm px-5 py-4 text-on-surface font-body-md">
+<p class="leading-relaxed">זה נשמע מקסים. מה דעתכם על שייט גונדולה פרטי בשקיעה, ואחריו ארוחת ערב במסעדה על הגג? הנה אפשרות שמתאימה בדיוק.</p>
+</div>
+</div>
+<!-- Premium Date Card UI -->
+<div class="flex flex-col items-start gap-2 max-w-[95%] w-full opacity-0 animate-fade-in-up delay-700 mx-auto">
+<div class="w-full relative group cursor-pointer">
+<!-- Outer glow effect on hover -->
+<div class="absolute -inset-0.5 bg-gradient-to-r from-primary to-tertiary-container rounded-2xl blur opacity-10 group-hover:opacity-20 transition duration-500"></div>
+<div class="relative w-full bg-surface-container-lowest border border-outline-variant/30 shadow-md rounded-2xl overflow-hidden transform transition-all duration-300 group-hover:scale-[1.02] group-hover:-translate-y-1">
+<!-- Shimmer effect -->
+<div class="absolute inset-0 z-20 pointer-events-none overflow-hidden rounded-2xl">
+<div class="w-full h-full bg-gradient-to-r from-transparent via-white/40 to-transparent absolute top-0 -left-[100%] animate-shimmer hidden group-hover:block"></div>
+</div>
+<div class="h-48 w-full relative">
+<img alt="Elegant rooftop dining" class="w-full h-full object-cover" data-alt="An elegant, high-end rooftop restaurant at twilight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbAn_gqZOR1QxHpj3e-AFDrvkHuoxpyg6s42J6hXJIIED0h7_zVwvf1K2YYXVyHy-aNN34mL7lyDa8uXBt2gOwh-T_X20Gix9Yx2GkyZ2pKrTZKUt_d83-6u8F3WBUFlxfPvKeiMItcTOEgnBLbzSJ6nsKHCWPsb1xXl5vi9gh3qL0Sb0-_Y2VRbhi1m2yPIJTMJQzzpt5wN_Cb6FRhjuOsSo_eU23AY34cKg-lKGnScX0IPR2TqXsFyb8xufjh733DTSIPUV1GU8q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-4 right-5 left-5 z-10">
+<h3 class="font-headline-lg text-[26px] text-white drop-shadow-md tracking-tight">The Conservatory</h3>
+</div>
+<button class="absolute top-4 left-4 w-10 h-10 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white border border-white/30 hover:bg-white/30 transition z-10">
+<span class="material-symbols-outlined text-[20px]" data-icon="bookmark">bookmark</span>
+</button>
+<!-- Premium Badge -->
+<div class="absolute top-4 right-4 bg-tertiary-container text-on-tertiary-container text-[10px] font-bold px-3 py-1 rounded-full shadow-sm z-10 uppercase tracking-widest">
+                            מומלץ
+                        </div>
+</div>
+<div class="p-5 flex flex-col gap-4 relative z-10 bg-surface-container-lowest">
+<div class="flex justify-between items-center text-on-surface-variant">
+<div class="flex items-center gap-1.5 font-label-sm text-[13px]">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="location_on">location_on</span>
+<span>במרחק 3.8 ק"מ</span>
+</div>
+<div class="flex text-tertiary font-medium text-sm tracking-widest">
+                                $$$$
+                            </div>
+</div>
+<p class="font-body-md text-[15px] text-on-surface leading-relaxed">חווית אוכל פרטית יוקרתית המשקיפה על קו הרקיע של העיר, הכוללת תפריט טעימות בלעדי בן 5 מנות. מומלץ במיוחד בשעות השקיעה.</p>
+<button class="w-full mt-2 bg-primary hover:bg-primary/90 text-on-primary font-label-md py-3 rounded-xl transition-all duration-300 flex justify-center items-center gap-2 shadow-sm">
+<span>צפה בפרטים ושריין</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex flex-col items-end gap-2 max-w-[85%] self-end opacity-0 animate-fade-in-up delay-900">
+<div class="bg-primary text-on-primary shadow-sm rounded-2xl rounded-tl-sm px-5 py-4 font-body-md">
+<p class="leading-relaxed">נראה מדהים, אבל אולי קצת יקר מדי להערב. משהו יותר ידידותי לתקציב?</p>
+</div>
+</div>
+<!-- AI Typing Indicator -->
+<div class="flex flex-col items-start gap-2 max-w-[85%] opacity-0 animate-fade-in-up delay-1100" id="typing-indicator">
+<div class="flex items-center gap-2 mb-1 pl-2">
+<div class="w-7 h-7 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shadow-sm">
+<span class="material-symbols-outlined text-[16px]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant uppercase tracking-wider">קונסיירז' דייטים</span>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/30 shadow-sm rounded-2xl rounded-tr-sm px-5 py-4 flex gap-1 items-center h-12">
+<div class="w-2 h-2 bg-primary/60 rounded-full animate-pulse-dot" style="animation-delay: 0ms;"></div>
+<div class="w-2 h-2 bg-primary/60 rounded-full animate-pulse-dot" style="animation-delay: 200ms;"></div>
+<div class="w-2 h-2 bg-primary/60 rounded-full animate-pulse-dot" style="animation-delay: 400ms;"></div>
+</div>
+</div>
+</main>
+<!-- Chat Input Area -->
+<div class="fixed bottom-[72px] w-full bg-surface/90 backdrop-blur-md border-t border-surface-variant/50 p-4 pt-3 z-20">
+<div class="flex gap-2 mb-3 overflow-x-auto pb-2 scrollbar-hide px-1">
+<span class="whitespace-nowrap px-4 py-2 bg-surface-container border border-outline-variant/50 rounded-full font-label-sm text-[13px] text-on-surface cursor-pointer hover:bg-surface-container-high transition shadow-sm">יותר פעיל</span>
+<span class="whitespace-nowrap px-4 py-2 bg-surface-container border border-outline-variant/50 rounded-full font-label-sm text-[13px] text-on-surface cursor-pointer hover:bg-surface-container-high transition shadow-sm">קרוב יותר לבית</span>
+<span class="whitespace-nowrap px-4 py-2 bg-primary-container/30 border border-primary/30 rounded-full font-label-sm text-[13px] text-primary cursor-pointer hover:bg-primary-container/50 transition shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+                תפתיע אותי
+            </span>
+</div>
+<div class="relative flex items-center max-w-3xl mx-auto">
+<input class="w-full bg-surface-container border border-outline-variant/50 rounded-full py-3.5 pr-5 pl-14 font-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary/50 focus:outline-none transition-all shadow-sm" placeholder="ספר לי מה עוד תרצה..." type="text"/>
+<button class="absolute left-2 w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center hover:bg-primary/90 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="arrow_upward">arrow_upward</span>
+</button>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 pb-safe bg-surface/90 backdrop-blur-md border-t border-surface-variant/50">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-2 hover:text-primary transition-colors active:scale-105 duration-200" href="#">
+<span class="material-symbols-outlined text-[24px]">explore</span>
+<span class="font-label-sm text-[10px] mt-1">גלה</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary px-5 py-2 relative" href="#">
+<div class="absolute inset-0 bg-primary/10 rounded-full blur-md"></div>
+<span class="material-symbols-outlined text-[28px] relative z-10 fill-icon">auto_awesome</span>
+<span class="font-label-sm text-[10px] mt-1 font-bold relative z-10">קונסיירז'</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-2 hover:text-primary transition-colors active:scale-105 duration-200" href="#">
+<span class="material-symbols-outlined text-[24px]">bookmark</span>
+<span class="font-label-sm text-[10px] mt-1">שמור</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-2 hover:text-primary transition-colors active:scale-105 duration-200" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="font-label-sm text-[10px] mt-1">אני</span>
+</a>
+</nav>
+<script>
+        setTimeout(() => {
+            const chatContainer = document.getElementById('chat-container');
+            chatContainer.scrollTo({
+                top: chatContainer.scrollHeight,
+                behavior: 'smooth'
+            });
+        }, 1200);
+    </script>
+</body></html>

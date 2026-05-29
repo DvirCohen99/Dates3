@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>דייטים שמורים - DateNight</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "tertiary": "#735c00",
+                "surface-bright": "#fcf9f8",
+                "on-background": "#1c1b1b",
+                "surface-container": "#f0eded",
+                "inverse-surface": "#313030",
+                "primary-fixed": "#ffd9de",
+                "secondary-fixed-dim": "#cbc6bd",
+                "on-tertiary": "#ffffff",
+                "on-primary": "#ffffff",
+                "on-tertiary-fixed-variant": "#574500",
+                "on-primary-fixed": "#400015",
+                "error-container": "#ffdad6",
+                "on-secondary-fixed-variant": "#494640",
+                "secondary": "#615e57",
+                "outline": "#877274",
+                "inverse-primary": "#ffb2be",
+                "on-error": "#ffffff",
+                "inverse-on-surface": "#f3f0ef",
+                "surface-variant": "#e5e2e1",
+                "surface-dim": "#dcd9d9",
+                "on-tertiary-fixed": "#241a00",
+                "secondary-fixed": "#e7e2d9",
+                "secondary-container": "#e7e2d9",
+                "primary-container": "#8e3a4d",
+                "outline-variant": "#d9c1c3",
+                "on-secondary-fixed": "#1d1b16",
+                "error": "#ba1a1a",
+                "on-primary-container": "#ffb9c4",
+                "on-surface-variant": "#544245",
+                "tertiary-fixed-dim": "#e9c349",
+                "on-surface": "#1c1b1b",
+                "surface": "#fcf9f8",
+                "primary-fixed-dim": "#ffb2be",
+                "primary": "#702336",
+                "on-tertiary-container": "#4f3e00",
+                "on-secondary-container": "#67645d",
+                "surface-tint": "#984255",
+                "surface-container-highest": "#e5e2e1",
+                "background": "#fcf9f8",
+                "surface-container-lowest": "#ffffff",
+                "tertiary-container": "#cca830",
+                "on-primary-fixed-variant": "#7a2b3e",
+                "surface-container-low": "#f6f3f2",
+                "on-error-container": "#93000a",
+                "tertiary-fixed": "#ffe088",
+                "surface-container-high": "#eae7e7",
+                "on-secondary": "#ffffff"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "margin-desktop": "64px",
+                "container-max": "1200px",
+                "base": "8px",
+                "margin-mobile": "16px",
+                "gutter": "24px"
+        },
+        "fontFamily": {
+                "headline-xl": [
+                        "Heebo"
+                ],
+                "label-md": [
+                        "Heebo"
+                ],
+                "headline-md": [
+                        "Heebo"
+                ],
+                "body-md": [
+                        "Heebo"
+                ],
+                "body-lg": [
+                        "Heebo"
+                ],
+                "headline-lg": [
+                        "Heebo"
+                ],
+                "label-sm": [
+                        "Heebo"
+                ],
+                "headline-lg-mobile": [
+                        "Heebo"
+                ]
+        },
+        "fontSize": {
+                "headline-xl": [
+                        "48px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-md": [
+                        "14px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "1.4",
+                                "fontWeight": "500"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "1.3",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "28px",
+                        {
+                                "lineHeight": "1.3",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            -webkit-tap-highlight-color: transparent;
+        }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-24 md:pb-0 flex flex-col font-body-md text-body-md text-on-surface">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-background dark:bg-background flat no shadows">
+<div class="flex justify-between items-center px-margin-mobile h-16 w-full">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high transition-colors p-2 rounded-full active:scale-95 duration-100 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary dark:text-primary-fixed-dim tracking-tight">DateNight</h1>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-all active:scale-95 duration-100 ml-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="movie">movie</span>
+<span class="font-label-md text-label-md">צפייה כרילס</span>
+</button><button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-high transition-colors p-2 rounded-full active:scale-95 duration-100 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto w-full pb-8">
+<div class="mt-8 mb-8">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-2">דייטים שמורים</h2>
+<p class="text-on-surface-variant font-body-md text-body-md">האוסף הנבחר של חוויות רומנטיות.</p>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-2 overflow-x-auto pb-4 mb-4 hide-scrollbar snap-x">
+<button class="snap-start flex-shrink-0 px-4 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md transition-all hover:opacity-90">הכל</button>
+<button class="snap-start flex-shrink-0 px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md transition-all hover:bg-secondary-container hover:text-on-secondary-container">אוכל</button>
+<button class="snap-start flex-shrink-0 px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md transition-all hover:bg-secondary-container hover:text-on-secondary-container">רומנטי</button>
+<button class="snap-start flex-shrink-0 px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md transition-all hover:bg-secondary-container hover:text-on-secondary-container">הרפתקה</button>
+<button class="snap-start flex-shrink-0 px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md transition-all hover:bg-secondary-container hover:text-on-secondary-container">רגוע</button>
+</div>
+<!-- Bento Grid / Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1 (Featured/Large) -->
+<article class="col-span-1 md:col-span-2 relative rounded-3xl overflow-hidden group cursor-pointer shadow-[0_4px_12px_rgba(216,75,97,0.08)] hover:shadow-[0_8px_24px_rgba(216,75,97,0.12)] transition-all duration-300 transform hover:scale-[1.01] h-[320px] bg-white">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A warmly lit, high-end romantic restaurant with dim ambient lighting, candles on tables, and soft focus background. The aesthetic is modern romanticism, featuring deep warm tones, subtle pink accents, and a feeling of intimacy. People are blurred in the background, focusing on a beautifully set table in the foreground. High quality, professional photography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCId_4UzrIWfWZ100dXVFfGaSMxEF0rFx83D3HBFfVTk0aALHoW1I050zSdYX47uFjCvEz4JgfQfRq3szmW_nyQHVEoDB_BO91KLRd8YVykrxyLmPLFSfyaaOKh2EkSam2nMmL5xeygORFsUsWklXb_BfghBJRBWeT5mXU7zWPyEE0ypu5qNFZljNxqZRgw2TU5SNaiF2iHXEc_A4ieVP4GPH05caq191D8YFJ47SmU_JxpidkWc3yH0eTkvyueaJnsXK3SdpRsu-r0');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+<button class="absolute top-4 left-4 bg-white/20 backdrop-blur-md p-2 rounded-full text-white hover:bg-white/40 transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="absolute bottom-0 right-0 left-0 p-6 flex flex-col justify-end">
+<span class="bg-primary/90 text-white font-label-sm text-label-sm px-3 py-1 rounded-full w-max mb-3 backdrop-blur-sm">אוכל</span>
+<h3 class="font-headline-md text-headline-md text-white mb-2 shadow-sm">ארוחת ערב לאור נרות ב-L'Aura</h3><p class="font-label-sm text-label-sm text-white/70 mb-2 mt-[-4px]">בר יין ← תצפית כוכבים ← קינוח</p>
+<div class="flex items-center text-white/90 font-label-sm text-label-sm gap-4">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]" data-icon="location_on">location_on</span> 1.2 ק״מ</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]" data-icon="payments">payments</span> ₪₪₪</div>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="col-span-1 relative rounded-3xl overflow-hidden group cursor-pointer shadow-[0_4px_12px_rgba(216,75,97,0.08)] hover:shadow-[0_8px_24px_rgba(216,75,97,0.12)] transition-all duration-300 transform hover:scale-[1.02] h-[320px] bg-white">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A serene sunset view over a calm lake or ocean, with soft pastel pink and orange skies reflecting on the water. The mood is peaceful and deeply romantic, fitting the modern minimalist aesthetic. A subtle, warm glow permeates the scene, suggesting a quiet, intimate evening outdoors. High-resolution landscape photography." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_s6g-T2usvz8umn5pJjIKj_Y1ZI4rz2ui2zaI6mveZd6dJkJw9g_q1dsM0PzhTjgKd3nbmVCfnotngZ3MmmQQV5vThK6P0BBtvgRXRhfqY25xLzvxeR_6Bij7cZvodVCnRzBPChrlo-pJycXdasLuCpsIm0Y-TgcOan6_FH9eSjSmDKsGET1VnLhS50rX-ERYK2srb4hWF1dYF_Ggtn6hvl7ZzZfgdR4I1SmP_twS6VMKxRsybh1GY5qY5t3PKKtwEQuAr403UjGW');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<button class="absolute top-4 left-4 bg-white/20 backdrop-blur-md p-2 rounded-full text-white hover:bg-white/40 transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="absolute bottom-0 right-0 left-0 p-5">
+<span class="glass-card text-white font-label-sm text-label-sm px-3 py-1 rounded-full w-max mb-2 block">רומנטי</span>
+<h3 class="font-headline-md text-headline-md text-white mb-1 leading-tight">הליכת חוף בשקיעה</h3><p class="font-label-sm text-label-sm text-white/70 mb-2 mt-[-2px]">חוף פלמחים ← פיקניק שקיעה ← הליכה</p>
+<div class="flex items-center text-white/80 font-label-sm text-label-sm gap-3">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]" data-icon="location_on">location_on</span> 5.4 ק״מ</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]" data-icon="schedule">schedule</span> 1.5 שעות</div>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="col-span-1 relative rounded-3xl overflow-hidden group cursor-pointer shadow-[0_4px_12px_rgba(216,75,97,0.08)] hover:shadow-[0_8px_24px_rgba(216,75,97,0.12)] transition-all duration-300 transform hover:scale-[1.02] h-[280px] bg-white">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A modern, chic art gallery interior with minimalist white walls, displaying vibrant abstract contemporary art. Warm spotlighting illuminates the artwork. The aesthetic is sophisticated, clean, and cultured, perfect for a high-end date experience. The image feels airy and spacious, reflecting modern romanticism." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCMpfXck7Q2Clc5AwkAQXHa3wHQzjVTBZb4Ivsoqhpk8kjLkfqPiaY-hoKtK0VgLx1X5sXGC3R5dQcTiSpVrrHZuPQtYDWdIXki104f-h0FbT-GttKcVI-GtEHPsAIJZvdTYR_K6Tjl6x588Of8kH_zkp8c87ajhNU3ZHkIkeGK6szs9_7wdgk2dOBThgCPtrUhdl8Ai9ULReit-l1tM7f1LK_1krzV3GD5DmpNlF9wn1fg-9Pv7RbMY6qShvkNnD6AEXUdL-EFCAwR');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"></div>
+<button class="absolute top-4 left-4 bg-white/20 backdrop-blur-md p-2 rounded-full text-white hover:bg-white/40 transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="absolute bottom-0 right-0 left-0 p-5">
+<span class="bg-surface/90 text-on-surface font-label-sm text-label-sm px-3 py-1 rounded-full w-max mb-2 block backdrop-blur-sm">תרבות</span>
+<h3 class="font-headline-md text-headline-md text-white mb-1 leading-tight">תערוכת אמנות מודרנית</h3><p class="font-label-sm text-label-sm text-white/70 mb-2 mt-[-2px]">גלריה לאמנות ← קפה גלריה ← שיח פתוח</p>
+<div class="flex items-center text-white/80 font-label-sm text-label-sm gap-3">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]" data-icon="location_on">location_on</span> 3.0 ק״מ</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]" data-icon="payments">payments</span> ₪₪</div>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="col-span-1 relative rounded-3xl overflow-hidden group cursor-pointer shadow-[0_4px_12px_rgba(216,75,97,0.08)] hover:shadow-[0_8px_24px_rgba(216,75,97,0.12)] transition-all duration-300 transform hover:scale-[1.02] h-[280px] bg-white">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A cozy, intimately lit cocktail bar with warm wooden textures, glowing amber liquid in beautiful glasses, and soft background blur. The scene exudes a tactile warmth and relaxed atmosphere. Subtle rose and coral tones are present in the lighting, aligning with the brand's sophisticated concierge feel." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAazjthDpCtACWEE_I_9uYppSvyeaZCTTvr3iMouNoRbkpiAoWAt_lDKURfF9g814C0zpu9SO0z_plXHO3KtoD2Vj4n4nJ2hp6dhQHU-Y9RdbuWePXhhUbRSsIAwXK6o3b89Gg4DqBngVi8gPVmxq2L88QlJ7QUz5ydLFMKhIU7Xm5W8a1-K9b4-Qfx6vHN2BmaEHcXI3gE5gDyzhaS3O83mXDwDb-qb6B3hfBgf0iv8EuQISBccHagyptZLbEu0YBLDbM0LLxARgDl');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<button class="absolute top-4 left-4 bg-white/20 backdrop-blur-md p-2 rounded-full text-white hover:bg-white/40 transition-colors">
+<span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="absolute bottom-0 right-0 left-0 p-5">
+<span class="bg-secondary/90 text-white font-label-sm text-label-sm px-3 py-1 rounded-full w-max mb-2 block backdrop-blur-sm">רגוע</span>
+<h3 class="font-headline-md text-headline-md text-white mb-1 leading-tight">טעימות בר ספיקאיזי</h3><p class="font-label-sm text-label-sm text-white/70 mb-2 mt-[-2px]">כניסה סודית ← קוקטיילים ← מוזיקת ג'אז</p>
+<div class="flex items-center text-white/80 font-label-sm text-label-sm gap-3">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]" data-icon="location_on">location_on</span> 0.8 ק״מ</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]" data-icon="local_bar">local_bar</span> קוקטיילים</div>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe shadow-[0_-4px_12px_rgba(171,41,66,0.08)] bg-surface dark:bg-surface-container-low rounded-t-xl">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined mb-1" data-icon="explore">explore</span>
+<span class="font-label-sm text-label-sm">גילוי</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-full px-5 py-1 hover:opacity-80 transition-opacity scale-105 duration-200 ease-out">
+<span class="material-symbols-outlined mb-1" data-icon="bookmark" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+<span class="font-label-sm text-label-sm font-bold">שמורים</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined mb-1" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-sm text-label-sm">צ'אט AI</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant px-3 py-1 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm">פרופיל</span>
+</button>
+</nav>
+</body></html>

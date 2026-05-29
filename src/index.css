@@ -1,0 +1,718 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@1,9..144,300..600,0..100&display=swap');
+@import "tailwindcss";
+
+/* ════════════════════════════════════════════════════════════════════════════
+   DATENIGHT · DESIGN TOKENS — "DateNight Rose"
+   Light cream background, deep wine-rose primary, Heebo typography.
+   ════════════════════════════════════════════════════════════════════════════ */
+
+/* ── Local fonts ── Heebo (Hebrew primary) / Inter (Latin) ─────────────── */
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-VariableFont_opsz_wght.ttf') format('truetype-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-058F, U+0600-FB1C, U+FB50-FFFF;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Italic-VariableFont_opsz_wght.ttf') format('truetype-variations');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0000-058F, U+0600-FB1C, U+FB50-FFFF;
+}
+@font-face {
+  font-family: 'Heebo';
+  src: url('/fonts/Heebo-VariableFont_wght.ttf') format('truetype-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ── DateNight Rose palette ── */
+  --dn-primary:                  #702336;
+  --dn-primary-container:        #8e3a4d;
+  --dn-on-primary:               #ffffff;
+  --dn-on-primary-container:     #ffb9c4;
+  --dn-inverse-primary:          #ffb2be;
+  --dn-primary-fixed:            #ffd9de;
+  --dn-secondary:                #615e57;
+  --dn-secondary-container:      #e7e2d9;
+  --dn-on-secondary-container:   #67645d;
+  --dn-tertiary:                 #735c00;
+  --dn-background:               #fcf9f8;
+  --dn-surface:                  #fcf9f8;
+  --dn-nav-glass-bg:             rgba(252, 249, 248, 0.58);
+  --dn-brand-separator:          rgba(112,35,54,0.20);
+  --dn-surface-bright:           #fcf9f8;
+  --dn-surface-dim:              #dcd9d9;
+  --dn-surface-container-lowest: #ffffff;
+  --dn-surface-container-low:    #f6f3f2;
+  --dn-surface-container:        #f0eded;
+  --dn-surface-container-high:   #eae7e7;
+  --dn-surface-container-highest:#e5e2e1;
+  --dn-on-background:            #1c1b1b;
+  --dn-on-surface:               #1c1b1b;
+  --dn-on-surface-variant:       #544245;
+  --dn-outline:                  #877274;
+  --dn-outline-variant:          #d9c1c3;
+  --dn-error:                    #ba1a1a;
+
+  /* ── Legacy brand (kept for backward compat) ── */
+  --brand-rose:    #702336;
+  --brand-pink:    #8e3a4d;
+  --brand-magenta: #ab2942;
+  --brand-orchid:  #c4415e;
+  --brand-violet:  #702336;
+  --brand-indigo:  #55192a;
+
+  --gradient-brand:   linear-gradient(135deg, #702336 0%, #8e3a4d 100%);
+  --gradient-brand-v: linear-gradient(180deg, #702336 0%, #8e3a4d 100%);
+  --gradient-flare:   radial-gradient(120% 80% at 70% 20%, #702336 0%, #8e3a4d 35%, #c4415e 70%, #fcf9f8 100%);
+  --gradient-dusk:    linear-gradient(160deg, #702336 0%, #8e3a4d 38%, #ab2942 65%, #c4415e 100%);
+  --gradient-ember:   linear-gradient(135deg, #ab2942 0%, #702336 100%);
+
+  /* ── Ink (on light — default) ── */
+  --ink-100: #1c1b1b;
+  --ink-90:  #1c1b1b;
+  --ink-70:  #544245;
+  --ink-50:  #877274;
+  --ink-30:  #d9c1c3;
+
+  /* ── Ink (on dark — for overlays) ── */
+  --ink-onlight-1: #1c1b1b;
+  --ink-onlight-2: #544245;
+  --ink-onlight-3: #877274;
+  --ink-onlight-4: #d9c1c3;
+
+  /* ── Surfaces (light defaults) ── */
+  --bg-deep:      #fcf9f8;
+  --bg-midnight:  #fcf9f8;
+  --bg-card:      #ffffff;
+  --bg-card-2:    #f0eded;
+  --bg-elevated:  #f6f3f2;
+  --bg-glass:     rgba(252, 249, 248, 0.88);
+  --bg-glass-light: rgba(112, 35, 54, 0.04);
+
+  /* ── Light surfaces ── */
+  --bg-blush:  #fcf9f8;
+  --bg-petal:  #f6f3f2;
+  --bg-cream:  #fcf9f8;
+  --surface-1: #ffffff;
+  --surface-2: #f0eded;
+  --surface-3: #eae7e7;
+
+  /* ── Hairlines (light defaults) ── */
+  --hairline-dark:         rgba(112, 35, 54, 0.08);
+  --hairline-mid:          rgba(112, 35, 54, 0.12);
+  --hairline-strong:       rgba(112, 35, 54, 0.20);
+  --hairline-light:        rgba(112, 35, 54, 0.08);
+  --hairline-light-strong: rgba(112, 35, 54, 0.14);
+
+  /* ── Radii ── */
+  --r-xs:   6px;
+  --r-sm:   10px;
+  --r-md:   14px;
+  --r-lg:   20px;
+  --r-xl:   28px;
+  --r-2xl:  36px;
+  --r-pill: 999px;
+
+  /* ── Elevation (light) ── */
+  --shadow-xs:          0 1px 2px rgba(28, 27, 27, 0.06);
+  --shadow-sm:          0 4px 12px rgba(112, 35, 54, 0.08);
+  --shadow-md:          0 8px 24px rgba(112, 35, 54, 0.10);
+  --shadow-lg:          0 16px 48px rgba(112, 35, 54, 0.14);
+  --shadow-glow:        0 0 32px rgba(112, 35, 54, 0.25);
+  --shadow-glow-magenta: 0 0 32px rgba(142, 58, 77, 0.25);
+  --shadow-card-light:  0 8px 24px rgba(112, 35, 54, 0.08);
+  --shadow-press:       inset 0 2px 8px rgba(112, 35, 54, 0.12);
+
+  /* ── Spacing (8pt grid) ── */
+  --s-1:  4px;
+  --s-2:  8px;
+  --s-3:  12px;
+  --s-4:  16px;
+  --s-5:  20px;
+  --s-6:  24px;
+  --s-7:  32px;
+  --s-8:  40px;
+  --s-9:  56px;
+  --s-10: 72px;
+
+  /* ── Typography ── */
+  --font-display:   'Heebo', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body:      'Heebo', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-editorial: 'Fraunces', 'Heebo', serif;
+  --font-mono:      ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --t-display-xl: 48px;
+  --t-display-lg: 32px;
+  --t-display-md: 28px;
+  --t-h1: 24px;
+  --t-h2: 20px;
+  --t-h3: 17px;
+  --t-body-lg: 18px;
+  --t-body: 16px;
+  --t-body-sm: 14px;
+  --t-caption: 12px;
+  --t-micro: 11px;
+
+  --w-light:   300;
+  --w-regular: 400;
+  --w-medium:  500;
+  --w-semi:    600;
+  --w-bold:    700;
+  --w-heavy:   800;
+
+  --lh-tight:   1.1;
+  --lh-snug:    1.25;
+  --lh-normal:  1.4;
+  --lh-relaxed: 1.6;
+
+  --ls-tight:  -0.02em;
+  --ls-snug:   -0.01em;
+  --ls-normal:  0;
+  --ls-wide:    0.02em;
+  --ls-wider:   0.08em;
+
+  /* ── Motion ── */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in:     cubic-bezier(0.4, 0, 1, 1);
+  --d-instant:   100ms;
+  --d-fast:      180ms;
+  --d-base:      260ms;
+  --d-slow:      420ms;
+  --d-lux:       600ms;
+
+  /* ── Blur ── */
+  --blur-sm: blur(8px) saturate(140%);
+  --blur-md: blur(18px) saturate(160%);
+  --blur-lg: blur(32px) saturate(180%);
+
+  /* ════════════════════════════════════════════════════════════════════════
+     SEMANTIC ALIASES — components reference these
+     ════════════════════════════════════════════════════════════════════════ */
+  --color-primary:                   var(--dn-primary);
+  --color-primary-light:             var(--dn-primary-container);
+  --color-primary-container:         rgba(112, 35, 54, 0.12);
+  --color-on-primary:                #ffffff;
+  --color-inverse-primary:           var(--dn-inverse-primary);
+  --color-on-primary-container:      var(--dn-on-primary-container);
+
+  --color-secondary:                 var(--dn-secondary);
+  --color-secondary-container:       var(--dn-secondary-container);
+  --color-on-secondary:              #ffffff;
+  --color-on-secondary-container:    var(--dn-on-secondary-container);
+
+  --color-tertiary:                  var(--dn-tertiary);
+  --color-tertiary-container:        rgba(115, 92, 0, 0.12);
+
+  --color-background:                var(--dn-background);
+  --color-surface:                   var(--dn-surface-container-lowest);
+  --color-surface-lowest:            var(--dn-surface-container-lowest);
+  --color-surface-low:               var(--dn-surface-container-low);
+  --color-surface-container:         var(--dn-surface-container);
+  --color-surface-container-high:    var(--dn-surface-container-high);
+  --color-surface-container-highest: var(--dn-surface-container-highest);
+  --color-surface-dim:               var(--dn-surface-dim);
+  --color-surface-bright:            var(--dn-surface-bright);
+
+  --color-on-background:             var(--dn-on-background);
+  --color-on-surface:                var(--dn-on-surface);
+  --color-on-surface-variant:        var(--dn-on-surface-variant);
+  --color-inverse-surface:           #313030;
+  --color-inverse-on-surface:        #f3f0ef;
+
+  --color-outline:                   var(--dn-outline);
+  --color-outline-variant:           var(--dn-outline-variant);
+
+  --color-error:           var(--dn-error);
+  --color-error-container: rgba(186, 26, 26, 0.12);
+
+  /* ── Semantic accents ── */
+  --accent:         var(--dn-primary);
+  --accent-pressed: #55192a;
+  --on-accent:      #ffffff;
+  --love:           var(--dn-primary);
+  --pass:           var(--dn-on-surface-variant);
+  --success:        #34D399;
+  --warning:        #FBBF24;
+  --danger:         var(--dn-error);
+  --info:           #60A5FA;
+
+  /* ─── Legacy radius aliases ─── */
+  --radius:      var(--r-lg);
+  --radius-sm:   var(--r-sm);
+  --radius-md:   var(--r-md);
+  --radius-xl:   var(--r-xl);
+  --radius-full: var(--r-pill);
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   RESET
+   ════════════════════════════════════════════════════════════════════════════ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--dn-background);
+  color: var(--dn-on-background);
+  direction: rtl;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overscroll-behavior: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  margin: 0;
+  line-height: var(--lh-snug);
+}
+p, span { margin: 0; }
+
+/* ── Material Symbols ── */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: 'liga';
+  user-select: none;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 3px; height: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--dn-outline-variant); border-radius: 4px; }
+
+/* ── Focus ── */
+:focus-visible {
+  outline: 2px solid var(--dn-primary);
+  outline-offset: 2px;
+}
+
+/* ── No scrollbar utility ── */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* ── Screen-reader only utility ── */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   LEAFLET OVERRIDES
+   ════════════════════════════════════════════════════════════════════════════ */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--r-lg);
+  font-family: var(--font-body) !important;
+}
+.leaflet-popup-content-wrapper {
+  background: var(--dn-surface-container-lowest) !important;
+  color: var(--dn-on-surface) !important;
+  border-radius: var(--r-md) !important;
+  box-shadow: var(--shadow-md) !important;
+  direction: rtl;
+  border: 1px solid var(--dn-outline-variant) !important;
+}
+.leaflet-popup-tip { background: var(--dn-surface-container-lowest) !important; }
+
+/* ════════════════════════════════════════════════════════════════════════════
+   UTILITY CLASSES
+   ════════════════════════════════════════════════════════════════════════════ */
+
+/* Glassmorphism — bottom nav and floating elements (light) */
+.glass {
+  background: rgba(252, 249, 248, 0.92);
+  backdrop-filter: var(--blur-md);
+  -webkit-backdrop-filter: var(--blur-md);
+  border-top: 1px solid rgba(112, 35, 54, 0.06);
+}
+
+.card-shadow  { box-shadow: var(--shadow-md); }
+.ambient-shadow { box-shadow: var(--shadow-card-light); }
+
+/* ── Shimmer skeleton (light) ── */
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--dn-surface-container)     25%,
+    var(--dn-surface-container-low) 50%,
+    var(--dn-surface-container)     75%
+  );
+  background-size: 800px 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+/* ── FAB pulse animation ── */
+@keyframes fab-pulse {
+  0%, 100% { box-shadow: 0 4px 20px rgba(112,35,54,0.45); }
+  50%       { box-shadow: 0 4px 28px rgba(112,35,54,0.70); }
+}
+
+@keyframes title-heart-appear {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes title-heart-pulse {
+  0%, 100% {
+    transform: rotate(-45deg) scale(1);
+  }
+  18% {
+    transform: rotate(-45deg) scale(1.18);
+  }
+  36% {
+    transform: rotate(-45deg) scale(1);
+  }
+}
+
+@keyframes title-heart-ripple {
+  0%, 17.99% {
+    opacity: 0;
+    transform: rotate(-45deg) scale(0.86);
+  }
+  18% {
+    opacity: 0.34;
+    transform: rotate(-45deg) scale(0.86);
+  }
+  42% {
+    opacity: 0.12;
+    transform: rotate(-45deg) scale(1.36);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(-45deg) scale(2.15);
+  }
+}
+
+.inline-title-heart {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  overflow: visible;
+  pointer-events: none;
+  vertical-align: middle;
+  animation: title-heart-appear 450ms var(--ease-out) 720ms both;
+}
+
+.inline-title-heart__ripple {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: title-heart-ripple 5s ease-out infinite;
+}
+
+.inline-title-heart__ripple-shape {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.inline-title-heart__icon {
+  position: relative;
+  z-index: 1;
+  font-size: 28px;
+  color: var(--dn-primary);
+  line-height: 1;
+  display: block;
+  filter: drop-shadow(0 0 8px rgba(112,35,54,0.6));
+  transform-origin: center;
+  animation: title-heart-pulse 5s ease-in-out infinite;
+}
+
+/* ── Pill chip ── */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 14px;
+  border-radius: var(--r-pill);
+  font-size: 13px;
+  font-weight: 500;
+  font-family: var(--font-body);
+  background: var(--dn-surface-container);
+  color: var(--dn-on-surface-variant);
+  border: 1px solid var(--dn-outline-variant);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all var(--d-fast) var(--ease-smooth);
+}
+.chip.active {
+  background: var(--dn-primary);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 4px 14px rgba(112, 35, 54, 0.3);
+}
+
+/* ── Primary button ── */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 32px;
+  border-radius: var(--r-pill);
+  background: var(--dn-primary);
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: transform var(--d-fast) var(--ease-spring),
+              box-shadow var(--d-base) var(--ease-smooth);
+  box-shadow: 0 4px 16px rgba(112, 35, 54, 0.32);
+  user-select: none;
+}
+.btn-primary:active {
+  transform: scale(0.96);
+  box-shadow: var(--shadow-xs);
+}
+
+/* ── Open/closed badges ── */
+.badge-open {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 2px 8px; border-radius: var(--r-pill);
+  font-size: 11px; font-weight: 700;
+  background: rgba(52, 211, 153, 0.12); color: #059669;
+}
+.badge-closed {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 2px 8px; border-radius: var(--r-pill);
+  font-size: 11px; font-weight: 700;
+  background: rgba(186, 26, 26, 0.12); color: var(--dn-error);
+}
+
+/* ── Range input accent ── */
+input[type="range"] { accent-color: var(--dn-primary); }
+
+/* ── Toggle (iOS-style) ── */
+.toggle {
+  position: relative;
+  width: 52px;
+  height: 30px;
+  flex-shrink: 0;
+}
+.toggle input { opacity: 0; width: 0; height: 0; }
+.toggle .track {
+  position: absolute; inset: 0;
+  background: var(--dn-surface-container-high);
+  border-radius: var(--r-pill);
+  transition: background var(--d-fast) var(--ease-smooth);
+  cursor: pointer;
+}
+.toggle input:checked + .track {
+  background: var(--dn-primary);
+  box-shadow: 0 0 12px rgba(112, 35, 54, 0.3);
+}
+.toggle .thumb {
+  position: absolute;
+  top: 3px; left: 3px;
+  width: 24px; height: 24px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: left var(--d-fast) var(--ease-spring);
+  pointer-events: none;
+}
+.toggle input:checked ~ .thumb { left: 25px; }
+
+/* ── Ambient background glows (light) ── */
+.app-glow-top {
+  position: absolute; top: -180px; right: -100px;
+  width: 460px; height: 360px;
+  background: radial-gradient(circle, rgba(112,35,54,0.06) 0%, rgba(142,58,77,0.04) 40%, transparent 70%);
+  pointer-events: none; z-index: 0;
+}
+.app-glow-bottom {
+  position: absolute; bottom: -160px; left: -120px;
+  width: 420px; height: 340px;
+  background: radial-gradient(circle, rgba(142,58,77,0.05) 0%, rgba(112,35,54,0.03) 40%, transparent 70%);
+  pointer-events: none; z-index: 0;
+}
+
+/* ── Particles (for splash) ── */
+@keyframes float-particle {
+  0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.6; }
+  33% { transform: translateY(-20px) rotate(120deg); opacity: 0.9; }
+  66% { transform: translateY(10px) rotate(240deg); opacity: 0.5; }
+}
+
+/* ── Ken Burns (for splash background) ── */
+@keyframes ken-burns {
+  0% { transform: scale(1) translate(0, 0); }
+  100% { transform: scale(1.08) translate(-1%, -1%); }
+}
+
+/* ── Fade in up ── */
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Reels: vertical snap scroll ── */
+.reels-container {
+  height: 100%;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.reels-container::-webkit-scrollbar { display: none; }
+
+.reel-slide {
+  height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  position: relative;
+  flex-shrink: 0;
+}
+
+/* ════════════════════════════════════════════════════════════════════════════
+   DARK THEME — applied via [data-theme="dark"] on <html>
+   ════════════════════════════════════════════════════════════════════════════ */
+[data-theme="dark"] {
+  --bg-deep:      #0B0820;
+  --bg-midnight:  #14102E;
+  --bg-card:      #1E1942;
+  --bg-card-2:    #2A2256;
+  --bg-elevated:  #342B66;
+  --bg-glass:     rgba(30, 25, 66, 0.62);
+
+  --ink-100: #FFFFFF;
+  --ink-90:  #F7F2FB;
+  --ink-70:  #C7BDD9;
+  --ink-50:  #8C7FA8;
+  --ink-30:  #4F4566;
+
+  --hairline-dark:   rgba(255, 255, 255, 0.08);
+  --hairline-mid:    rgba(255, 255, 255, 0.14);
+  --hairline-strong: rgba(255, 255, 255, 0.22);
+
+  --dn-background:               #14102E;
+  --dn-surface:                  #1E1942;
+  --dn-surface-container-lowest: #0B0820;
+  --dn-surface-container-low:    #14102E;
+  --dn-surface-container:        #1E1942;
+  --dn-surface-container-high:   #2A2256;
+  --dn-surface-container-highest:#342B66;
+  --dn-on-background:            #FFFFFF;
+  --dn-on-surface:               #FFFFFF;
+  --dn-on-surface-variant:       #C7BDD9;
+  --dn-outline:                  #8C7FA8;
+  --dn-outline-variant:          rgba(255,255,255,0.14);
+  --dn-primary:                  #ffb2be;
+  --dn-on-primary:               #400015;
+  --dn-primary-container:        #5a1a2a;
+  --dn-on-primary-container:     #ffd9de;
+
+  --shadow-xs: 0 1px 2px rgba(11, 8, 32, 0.4);
+  --shadow-sm: 0 4px 12px rgba(11, 8, 32, 0.35);
+  --shadow-md: 0 10px 32px rgba(11, 8, 32, 0.45);
+  --shadow-lg: 0 24px 64px rgba(11, 8, 32, 0.55);
+  --shadow-card-light: 0 4px 24px rgba(0,0,0,0.3);
+
+  --color-primary:                   #ffb2be;
+  --color-primary-container:         rgba(255, 178, 190, 0.15);
+  --color-on-primary-container:      #ffd9de;
+  --color-background:                #14102E;
+  --color-surface:                   #1E1942;
+  --color-surface-lowest:            #0B0820;
+  --color-surface-low:               #14102E;
+  --color-surface-container:         #1E1942;
+  --color-surface-container-high:    #2A2256;
+  --color-surface-container-highest: #342B66;
+  --color-on-background:             #FFFFFF;
+  --color-on-surface:                #FFFFFF;
+  --color-on-surface-variant:        #C7BDD9;
+  --color-outline:                   #8C7FA8;
+  --color-outline-variant:           rgba(255,255,255,0.14);
+
+  --brand-rose:    #FF2E63;
+  --gradient-brand: linear-gradient(135deg, #FF2E63 0%, #D6258E 45%, #7B1FA2 100%);
+}
+
+[data-theme="dark"] body {
+  background-color: #14102E;
+  color: #FFFFFF;
+}
+
+[data-theme="dark"] {
+  --dn-nav-glass-bg: rgba(20, 16, 46, 0.62);
+  --dn-brand-separator: rgba(140,127,168,0.30);
+}
+
+[data-theme="dark"] .glass {
+  background: rgba(20, 16, 46, 0.88);
+  backdrop-filter: var(--blur-md);
+  -webkit-backdrop-filter: var(--blur-md);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .shimmer {
+  background: linear-gradient(
+    90deg,
+    #1E1942 25%,
+    #2A2256 50%,
+    #1E1942 75%
+  );
+  background-size: 800px 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DateNight - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#544245",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#ffd9de",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-primary-fixed": "#400015",
+                        "on-secondary-fixed": "#1d1b16",
+                        "on-secondary-container": "#67645d",
+                        "outline-variant": "#d9c1c3",
+                        "on-tertiary-fixed": "#241a00",
+                        "surface-bright": "#fcf9f8",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#dcd9d9",
+                        "surface-container": "#f0eded",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#e7e2d9",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "tertiary": "#735c00",
+                        "on-primary-container": "#ffb9c4",
+                        "inverse-primary": "#ffb2be",
+                        "surface-container-low": "#f6f3f2",
+                        "secondary": "#615e57",
+                        "primary-fixed-dim": "#ffb2be",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#4f3e00",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#1c1b1b",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#eae7e7",
+                        "on-secondary-fixed-variant": "#494640",
+                        "tertiary-container": "#cca830",
+                        "surface": "#fcf9f8",
+                        "primary-container": "#8e3a4d",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-primary-fixed-variant": "#7a2b3e",
+                        "inverse-surface": "#313030",
+                        "outline": "#877274",
+                        "on-background": "#1c1b1b",
+                        "secondary-container": "#e7e2d9",
+                        "surface-tint": "#984255",
+                        "secondary-fixed-dim": "#cbc6bd",
+                        "primary": "#702336",
+                        "tertiary-fixed": "#ffe088",
+                        "background": "#fcf9f8",
+                        "surface-variant": "#e5e2e1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "base": "8px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Heebo"],
+                        "label-md": ["Heebo"],
+                        "label-sm": ["Heebo"],
+                        "headline-xl": ["Heebo"],
+                        "body-md": ["Heebo"],
+                        "headline-lg-mobile": ["Heebo"],
+                        "headline-lg": ["Heebo"],
+                        "body-lg": ["Heebo"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md h-screen w-screen overflow-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation (Web) / Top App Bar (Mobile) -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-sm dark:shadow-none flex flex-row-reverse justify-between items-center px-margin-mobile md:px-margin-desktop h-16">
+<div class="flex items-center gap-4 flex-row-reverse">
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">DateNight</span>
+</div>
+<div class="hidden md:flex flex-row-reverse items-center gap-8">
+<!-- Web Nav Links mapped from BottomNav logic -->
+<a class="flex flex-row-reverse items-center gap-2 text-primary font-bold hover:opacity-80 transition-opacity active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined icon-filled" data-icon="explore">explore</span>
+<span class="font-label-md text-label-md">גילוי</span>
+</a>
+<a class="flex flex-row-reverse items-center gap-2 text-on-surface-variant hover:text-primary transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-md text-label-md">צ'אט AI</span>
+</a>
+<a class="flex flex-row-reverse items-center gap-2 text-on-surface-variant hover:text-primary transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-label-md text-label-md">שמורים</span>
+</a>
+<a class="flex flex-row-reverse items-center gap-2 text-on-surface-variant hover:text-primary transition-colors active:scale-95 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-md text-label-md">פרופיל</span>
+</a>
+</div>
+<button class="md:hidden p-2 text-primary hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</header>
+<!-- Main Fullscreen Cinematic Area -->
+<main class="relative h-full w-full flex flex-col justify-center items-center pt-16 pb-20 md:pb-0 px-margin-mobile md:px-margin-desktop">
+<!-- Background Image -->
+<div class="absolute inset-0 w-full h-full -z-10 bg-black">
+<img alt="" class="w-full h-full object-cover opacity-60" src="https://lh3.googleusercontent.com/aida/ADBb0uhg07m3awumrLyyYviaoTMEHYp1A4O9pLeve337uWv8GV_ZoEKrVJveKwkWCXV4iVOkSMD1Svqm1zMVwBDvubLUkhz9mynLj5rfFLvGHCBE5xzQn5HVHqmtTVE064wPEsgZEOH6zZc2HA_uM3oFxEA-oSAHZpXCsf0QtdVvPJjQjmEYoJqQPm8dORmbQqe_KU4RH5g4F3Wm1UAED2caQO8GkipuCruHV6ip1kK1FHW1sDInZgW1y4HPwVKA"/>
+</div>
+<!-- Glassmorphism Search Container -->
+<div class="w-full max-w-2xl bg-surface/30 backdrop-blur-xl border border-white/20 rounded-[24px] p-6 md:p-10 shadow-[0_8px_32px_rgba(0,0,0,0.2)] text-white flex flex-col gap-8">
+<!-- Headers -->
+<div class="text-center space-y-4">
+<h1 class="font-headline-xl text-headline-xl md:text-5xl lg:text-6xl text-white drop-shadow-md">
+                    תכננו משהו בלתי נשכח.
+                </h1>
+<p class="font-body-lg text-body-lg text-white/90 font-medium">
+                    הדייט המושלם שלכם מתחיל כאן.
+                </p>
+</div>
+<!-- Search Form -->
+<form class="space-y-6">
+<!-- Inputs Row 1: Location & Date -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Location -->
+<div class="relative group">
+<label class="block font-label-md text-label-md text-white/80 mb-2 mr-2">מיקום</label>
+<div class="flex items-center bg-white/10 border border-white/20 rounded-xl px-4 py-3 group-hover:bg-white/20 transition-colors focus-within:border-primary-fixed-dim">
+<span class="material-symbols-outlined text-white mr-2 ml-3">location_on</span>
+<input class="w-full bg-transparent border-none text-white placeholder-white/60 focus:ring-0 p-0 font-body-md text-right dir-rtl" placeholder="המיקום הנוכחי שלי" type="text"/>
+</div>
+</div>
+<!-- Date -->
+<div class="relative group">
+<label class="block font-label-md text-label-md text-white/80 mb-2 mr-2">תאריך</label>
+<div class="flex items-center bg-white/10 border border-white/20 rounded-xl px-4 py-3 group-hover:bg-white/20 transition-colors focus-within:border-primary-fixed-dim">
+<span class="material-symbols-outlined text-white mr-2 ml-3">calendar_today</span>
+<select class="w-full bg-transparent border-none text-white focus:ring-0 p-0 font-body-md text-right dir-rtl appearance-none cursor-pointer">
+<option class="text-on-surface bg-surface">הערב</option>
+<option class="text-on-surface bg-surface">מחר</option>
+<option class="text-on-surface bg-surface">תאריך מותאם</option>
+</select>
+<span class="material-symbols-outlined text-white/60 ml-2 pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Input Row 2: Budget -->
+<div>
+<label class="block font-label-md text-label-md text-white/80 mb-3 mr-2">תקציב</label>
+<div class="flex flex-wrap gap-3">
+<label class="cursor-pointer">
+<input class="peer sr-only" name="budget" type="radio"/>
+<div class="px-6 py-2 rounded-full border border-white/30 bg-white/5 text-white peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container hover:bg-white/20 transition-all font-body-md whitespace-nowrap">
+                                חינמי לגמרי
+                            </div>
+</label>
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="budget" type="radio"/>
+<div class="px-6 py-2 rounded-full border border-white/30 bg-white/5 text-white peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container hover:bg-white/20 transition-all font-body-md">
+                                $
+                            </div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="budget" type="radio"/>
+<div class="px-6 py-2 rounded-full border border-white/30 bg-white/5 text-white peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container hover:bg-white/20 transition-all font-body-md">
+                                $$
+                            </div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="budget" type="radio"/>
+<div class="px-6 py-2 rounded-full border border-white/30 bg-white/5 text-white peer-checked:bg-primary-container peer-checked:border-primary-container peer-checked:text-on-primary-container hover:bg-white/20 transition-all font-body-md">
+                                $$$
+                            </div>
+</label>
+</div>
+</div>
+<!-- Primary CTA -->
+<button class="w-full mt-4 bg-primary-container text-on-primary-container hover:bg-surface-tint rounded-xl py-4 px-6 flex items-center justify-center gap-3 transition-all transform active:scale-[0.98] shadow-lg hover:shadow-primary-container/50 border border-primary-container" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-headline-md text-headline-md text-[20px] font-bold tracking-wide">מצא דייט</span>
+</button>
+</form>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex flex-row-reverse justify-around items-center py-3 px-4 bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-md shadow-[0_-4px_12px_rgba(142,58,77,0.05)] rounded-t-xl z-50">
+<!-- Active Tab: Discovery -->
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed-dim font-bold hover:text-primary dark:hover:text-primary-fixed-dim active:scale-90 transition-transform duration-300 w-16" href="#">
+<div class="bg-primary-container/20 px-4 py-1 rounded-full mb-1">
+<span class="material-symbols-outlined icon-filled text-2xl" data-icon="explore">explore</span>
+</div>
+<span class="font-label-sm text-label-sm">גילוי</span>
+</a>
+<!-- Inactive Tabs -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim active:scale-90 transition-transform duration-300 w-16" href="#">
+<div class="px-4 py-1 rounded-full mb-1">
+<span class="material-symbols-outlined text-2xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<span class="font-label-sm text-label-sm">צ'אט AI</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim active:scale-90 transition-transform duration-300 w-16" href="#">
+<div class="px-4 py-1 rounded-full mb-1">
+<span class="material-symbols-outlined text-2xl" data-icon="favorite">favorite</span>
+</div>
+<span class="font-label-sm text-label-sm">שמורים</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim active:scale-90 transition-transform duration-300 w-16" href="#">
+<div class="px-4 py-1 rounded-full mb-1">
+<span class="material-symbols-outlined text-2xl" data-icon="person">person</span>
+</div>
+<span class="font-label-sm text-label-sm">פרופיל</span>
+</a>
+</nav>
+</body></html>

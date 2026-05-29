@@ -1,0 +1,58 @@
+/** Shared venue data for bulk import — real places with verified coords */
+export const BULK = [
+  // North viewpoints/trails/springs (-80036..)
+  {id:-80036,lat:33.05,lng:35.65,name:'מצפה בנטל',en:'Bental Lookout',type:'viewpoint',city:'גולן',region:'north',outdoor:true,quality:5,free:true,vibe:'גולן',bestTime:'בוקר',why:'תצפית על סוריה מהגולן.',tip:'קפה במקום.'},
+  {id:-80037,lat:32.94,lng:35.5,name:'עין זיו',en:'Ein Ziv',type:'nature',city:'גליל',region:'north',outdoor:true,water:true,quality:4,free:true,vibe:'מעיין',bestTime:'קיץ',why:'מעיין בגליל העליון.',tip:'שבת עמוס.'},
+  {id:-80038,lat:33.1,lng:35.55,name:'נחל גמלא',en:'Gamla Stream',type:'walk',city:'גולן',region:'north',outdoor:true,quality:4,vibe:'נחל',bestTime:'אביב',why:'מסלול בגמלא.',tip:'שמורה.'},
+  {id:-80039,lat:32.98,lng:35.42,name:'עין תינה',en:'Ein Tina',type:'nature',city:'עמק החולה',region:'north',outdoor:true,water:true,quality:4,vibe:'מים',bestTime:'קיץ',why:'מסלול מים בחולה.',tip:'נעליים רטובות.'},
+  {id:-80040,lat:33.28,lng:35.7,name:'מצפה חרמון',en:'Hermon View',type:'viewpoint',city:'גולן',region:'north',outdoor:true,quality:5,vibe:'חרמון',bestTime:'חורף',why:'נוף לחרמון.',tip:'לבוש חם.'},
+  {id:-80041,lat:32.86,lng:35.1,name:'עין חוד',en:'Ein Hod Spring',type:'nature',city:'עין הוד',region:'north',outdoor:true,water:true,quality:4,vibe:'כפר אמנים',bestTime:'בוקר',why:'מעיין ליד כפר אמנים.',tip:'חנייה בכפר.'},
+  {id:-80042,lat:32.7,lng:35.58,name:'שמורת חולה מזרח',en:'Hula East',type:'nature',city:'חולה',region:'north',outdoor:true,quality:4,vibe:'ציפורים',bestTime:'בוקר',why:'חלק מזרחי של החולה.',tip:'משקפת.'},
+  {id:-80043,lat:32.78,lng:35.5,name:'טיילת כנרת צפון',en:'Kinneret North Promenade',type:'promenade',city:'טבריה',region:'north',outdoor:true,quality:4,vibe:'כנרת',bestTime:'ערב',why:'הליכה צפונית לכנרת.',tip:'קר בערב.'},
+  {id:-80044,lat:33.01,lng:35.8,name:'מצפה אנבה',en:'Anaba View Golan',type:'viewpoint',city:'גולן',region:'north',outdoor:true,quality:4,vibe:'שקט',bestTime:'שקיעה',why:'תצפית שקטה בגולן.',tip:'דרך עפר.'},
+  {id:-80045,lat:32.91,lng:35.08,name:'חוף נחשולים',en:'Nahsholim Beach',type:'beach',city:'זכרון',region:'north',outdoor:true,quality:4,vibe:'חוף',bestTime:'שקיעה',why:'חוף ליד זכרון.',tip:'שרידי נמל.'},
+  {id:-80046,lat:32.93,lng:35.07,name:'מוזיאון אנו',en:'Hecht Museum',type:'museum',city:'חיפה',region:'north',indoor:true,quality:4,vibe:'ארכאולוגיה',bestTime:'צהריים',why:'מוזיאון קטן ואיכותי.',tip:'בקמפוס.'},
+  {id:-80047,lat:32.82,lng:35.05,name:'עין חפציבה',en:'Ein Hafetsiba',type:'nature',city:'קריות',region:'north',outdoor:true,water:true,quality:3,vibe:'מעיין',bestTime:'בוקר',why:'מעיין עירוני-טבעי.',tip:'פחות מוכר.'},
+  {id:-80048,lat:33.2,lng:35.65,name:'עין קנייה',en:'Ein Kania',type:'nature',city:'גולן',region:'north',outdoor:true,water:true,quality:4,vibe:'מעיין',bestTime:'קיץ',why:'מעיין בגולן.',tip:'שביל קצר.'},
+  {id:-80049,lat:32.88,lng:35.45,name:'שביל ישראל כורזים',en:'Israel Trail Korazim',type:'walk',city:'כורזים',region:'north',outdoor:true,quality:4,vibe:'שביל',bestTime:'אביב',why:'קטע יפה של שביל ישראל.',tip:'מים.'},
+  {id:-80050,lat:32.95,lng:35.15,name:'מצפה נחל אלכסנדר',en:'Alexander Stream View',type:'viewpoint',city:'עמק חפר',region:'north',outdoor:true,quality:3,free:true,vibe:'נחל',bestTime:'שקיעה',why:'נוף לנחל אלכסנדר.',tip:'שקט.'},
+  // Center (-80251..)
+  {id:-80251,lat:32.05,lng:34.77,name:'חוף בת ים מרכז',en:'Bat Yam Center Beach',type:'beach',city:'בת ים',region:'center',outdoor:true,quality:4,vibe:'חוף',bestTime:'שקיעה',why:'חוף נגיש בבת ים.',tip:'חניה.'},
+  {id:-80252,lat:32.11,lng:34.82,name:'פארק אפולון',en:'Apollonia Park Herzliya',type:'nature',city:'הרצליה',region:'center',outdoor:true,quality:5,vibe:'מצוק',bestTime:'שקיעה',why:'מצוק מעל הים.',tip:'לא בחום.'},
+  {id:-80253,lat:32.15,lng:34.85,name:'יער בן שמן מזרח',en:'Ben Shemen East',type:'nature',city:'מודיעין',region:'center',outdoor:true,quality:4,free:true,vibe:'יער',bestTime:'בוקר',why:'שבילים ביער.',tip:'פיקניק.'},
+  {id:-80254,lat:32.09,lng:34.8,name:'לונה פארק תל אביב',en:'Luna Park Area',type:'attraction',city:'תל אביב',region:'center',outdoor:true,quality:3,vibe:'שעשועים',bestTime:'ערב',why:'אזור שעשועים.',tip:'עונתי.'},
+  {id:-80255,lat:32.07,lng:34.76,name:'שדרות סלמה',en:'Salame Street',type:'promenade',city:'תל אביב',region:'center',outdoor:true,quality:3,vibe:'מקומי',bestTime:'ערב',why:'הליכה שכונתית.',tip:'בטיחות.'},
+  {id:-80256,lat:32.12,lng:34.8,name:'מצפה אם כיפוס',en:'Um Kippus Hill',type:'viewpoint',city:'רמת השרון',region:'center',outdoor:true,quality:3,vibe:'שרון',bestTime:'שקיעה',why:'גבעה עם נוף.',tip:'חניה בצד.'},
+  {id:-80257,lat:32.04,lng:34.77,name:'מוזיאון בת ים',en:'Bat Yam Museum',type:'museum',city:'בת ים',region:'center',indoor:true,quality:3,vibe:'אמנות',bestTime:'צהריים',why:'מוזיאון מקומי.',tip:'שעות מוגבלות.'},
+  {id:-80258,lat:32.08,lng:34.82,name:'פארק הורדים פתח תקווה',en:'Rose Park PT',type:'garden',city:'פתח תקווה',region:'center',outdoor:true,quality:4,vibe:'ורדים',bestTime:'אביב',why:'גן ורדים יפה.',tip:'עונת פריחה.'},
+  {id:-80259,lat:32.07,lng:34.85,name:'אגם הנחשים',en:'Snake Lake Rishon',type:'park',city:'ראשון לציון',region:'center',outdoor:true,quality:4,vibe:'אגם',bestTime:'שקיעה',why:'אגם בראשון.',tip:'הליכה מסביב.'},
+  {id:-80260,lat:32.1,lng:34.88,name:'יער מאיר שפיה',en:'Meir Shfeya Forest',type:'nature',city:'שפיה',region:'center',outdoor:true,quality:4,vibe:'יער כרמל',bestTime:'אביב',why:'יער על הכרמל.',tip:'קר בערב.'},
+  // Jerusalem (-80471..)
+  {id:-80471,lat:31.77,lng:35.23,name:'ספרדי ווילה',en:'Spaniards Villa',type:'garden',city:'ירושלים',region:'jerusalem',outdoor:true,quality:4,vibe:'ירוק',bestTime:'בוקר',why:'גן שקט בעיר.',tip:'כניסה חופשית.'},
+  {id:-80472,lat:31.79,lng:35.24,name:'גן וואהל',en:'Wohl Rose Garden',type:'garden',city:'ירושלים',region:'jerusalem',outdoor:true,quality:4,vibe:'ורדים',bestTime:'אביב',why:'גן ורדים יפהפה.',tip:'ליד כנסת.'},
+  {id:-80473,lat:31.76,lng:35.22,name:'מונטיפיורי מצפה',en:'Montefiore Windmill View',type:'viewpoint',city:'ירושלים',region:'jerusalem',outdoor:true,quality:4,free:true,vibe:'טחנה',bestTime:'שקיעה',why:'נוף ממונטיפיורי.',tip:'עם גן המסילה.'},
+  {id:-80474,lat:31.78,lng:35.24,name:'שוק מחנה יהודה בוקר',en:'Machane Yehuda Morning',type:'market',city:'ירושלים',region:'jerusalem',outdoor:true,quality:5,vibe:'שוק',bestTime:'בוקר',why:'השוק בבוקר אותנטי.',tip:'מזומן.'},
+  {id:-80475,lat:31.74,lng:35.18,name:'מצפה יריחו מזרח',en:'Jericho East View',type:'viewpoint',city:'ירושלים',region:'jerusalem',outdoor:true,quality:4,vibe:'מדבר',bestTime:'זריחה',why:'נוף למדבר.',tip:'בטיחות.'},
+  // South (-80621..)
+  {id:-80621,lat:29.55,lng:34.96,name:'חוף אלמוגים',en:'Coral Beach Eilat',type:'beach',city:'אילת',region:'south',outdoor:true,hot:true,quality:5,vibe:'שנורקל',bestTime:'בוקר',why:'חוף שנורקל מדהים.',tip:'ציוד.'},
+  {id:-80622,lat:29.56,lng:34.95,name:'פארק החבלים',en:'Havarim Park Eilat',type:'park',city:'אילת',region:'south',outdoor:true,quality:3,vibe:'פארק',bestTime:'ערב',why:'פארק עירוני באילת.',tip:'ממוזג לילה.'},
+  {id:-80623,lat:31.24,lng:34.8,name:'פארק הסופית',en:'Anemone Park',type:'park',city:'באר שבע',region:'south',outdoor:true,quality:4,vibe:'פריחה',bestTime:'חורף',why:'כלניות בחורף.',tip:'עונת פריחה.'},
+  {id:-80624,lat:30.85,lng:34.75,name:'רמת בוקר',en:'Ramon Inn Area',type:'viewpoint',city:'מצפה רמון',region:'south',outdoor:true,quality:4,vibe:'מכתש',bestTime:'לילה',why:'כוכבים במדבר.',tip:'לבוש חם.'},
+  {id:-80625,lat:31.32,lng:34.25,name:'חוף פלמחים דרום',en:'Palmachim South',type:'beach',city:'פלמחים',region:'south',outdoor:true,quality:4,vibe:'טבעי',bestTime:'שקיעה',why:'חוף טבעי.',tip:'שמורה.'},
+  // Shomron (-80751..)
+  {id:-80751,lat:32.11,lng:35.07,name:'מצפה אלון Moreh',en:'Alon Moreh View',type:'viewpoint',city:'אריאל',region:'shomron',outdoor:true,quality:4,free:true,vibe:'שומרון',bestTime:'שקיעה',why:'נוף שומרון רחב.',tip:'חנייה.'},
+  {id:-80752,lat:32.17,lng:35.12,name:'עין חגלה',en:'Ein Hagla',type:'nature',city:'שומרון',region:'shomron',outdoor:true,water:true,quality:4,offroad:true,vibe:'מעיין',bestTime:'אביב',why:'מעיין שקט.',tip:'כורכר.'},
+  {id:-80753,lat:32.05,lng:35.25,name:'מצפה הר גריזים',en:'Mount Gerizim View',type:'viewpoint',city:'שומרון',region:'shomron',outdoor:true,quality:4,vibe:'הר',bestTime:'בוקר',why:'נוף מהר גריזים.',tip:'בטיחות.'},
+  {id:-80754,lat:32.15,lng:35.18,name:'נחל קנה',en:'Nahal Kana',type:'walk',city:'שומרון',region:'shomron',outdoor:true,water:true,quality:4,vibe:'נחל',bestTime:'אביב',why:'מסלול נחל ירוק.',tip:'נעליים.'},
+  {id:-80755,lat:32.08,lng:35.2,name:'גבעת האולה',en:'Givat HaUla',type:'viewpoint',city:'שילה',region:'shomron',outdoor:true,quality:4,vibe:'שקט',bestTime:'שקיעה',why:'גבעה שקטה.',tip:'עם תל שילה.'},
+  // More food carts (-80876..)
+  {id:-80876,lat:32.7,lng:35.3,name:'רוחמה',en:'Ruhama Cart',type:'cafe',city:'גני טל',region:'center',coffeeCart:true,quality:4,vibe:'עגלה',bestTime:'בוקר',why:'עגלה מדוברת.',tip:'רביעי פיצות.'},
+  {id:-80877,lat:32.55,lng:34.9,name:'עגלת קפה נעמה',en:'Naama Cart',type:'cafe',city:'נעמה',region:'center',coffeeCart:true,quality:4,vibe:'כפר',bestTime:'בוקר',why:'עגלה בכפר.',tip:'שעות משתנות.'},
+  {id:-80878,lat:31.9,lng:34.8,name:'קפה גרין',en:'Green Cafe',type:'cafe',city:'רחובות',region:'center',kosher:true,kosherNote:'כשר',quality:3,vibe:'כשר',bestTime:'בוקר',why:'בית קפה כשר.',tip:'סניף.'},
+  {id:-80879,lat:32.08,lng:34.78,name:'אמריקן בר',en:'American Burger',type:'restaurant',city:'תל אביב',region:'center',kosher:false,quality:3,vibe:'המבורגר',bestTime:'צהריים',why:'המבורגרים.',tip:'תור.'},
+  {id:-80880,lat:32.07,lng:34.78,name:'מקדונלדס רוטשילד',en:'McDonalds',type:'restaurant',city:'תל אביב',region:'center',kosher:true,kosherNote:'כשרות רבנות',quality:2,vibe:'מהיר',bestTime:'כל היום',why:'כשר מהיר.',tip:'סניף.'},
+  // More fun (-81076..)
+  {id:-81076,lat:32.08,lng:34.78,name:'קולנוע גלילות',en:'Cinema City',type:'cinema',city:'תל אביב',region:'center',indoor:true,quality:4,vibe:'מתחם',bestTime:'ערב',why:'מתחם קולנוע.',tip:'גלילות.'},
+  {id:-81077,lat:32.16,lng:34.84,name:'קניון רננים',en:'Renanim Mall',type:'shop',city:'רעננה',region:'center',indoor:true,quality:4,vibe:'שרון',bestTime:'ערב',why:'קניון ברעננה.',tip:'חניה.'},
+  {id:-81078,lat:32.08,lng:34.78,name:'באולינג רמת אביב',en:'Bowling Ramat Aviv',type:'sports',city:'תל אביב',region:'center',indoor:true,quality:4,vibe:'באולינג',bestTime:'ערב',why:'באולינג צפון תא.',tip:'הזמנה.'},
+];

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DateNight - My Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed-dim": "#cbc5c2",
+                      "surface-container-high": "#efe6e6",
+                      "on-primary-fixed": "#40000f",
+                      "surface-dim": "#e0d8d8",
+                      "surface-container-low": "#faf2f1",
+                      "on-primary-container": "#fffbff",
+                      "primary-container": "#cd4259",
+                      "outline-variant": "#dfbfc0",
+                      "on-tertiary-fixed": "#1d1b19",
+                      "surface-variant": "#e9e1e0",
+                      "inverse-primary": "#ffb2b8",
+                      "surface-container": "#f5eceb",
+                      "error": "#ba1a1a",
+                      "outline": "#8c7072",
+                      "on-error": "#ffffff",
+                      "background": "#fff8f7",
+                      "tertiary": "#5e5b59",
+                      "primary": "#ab2942",
+                      "on-tertiary-fixed-variant": "#494644",
+                      "secondary": "#99443f",
+                      "on-secondary-fixed-variant": "#7b2d29",
+                      "secondary-fixed": "#ffdad6",
+                      "on-secondary": "#ffffff",
+                      "primary-fixed-dim": "#ffb2b8",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-container": "#777471",
+                      "inverse-on-surface": "#f8efee",
+                      "tertiary-fixed": "#e7e1de",
+                      "secondary-container": "#fe938b",
+                      "on-tertiary-container": "#fffbff",
+                      "inverse-surface": "#342f2f",
+                      "error-container": "#ffdad6",
+                      "on-error-container": "#93000a",
+                      "on-tertiary": "#ffffff",
+                      "surface": "#fff8f7",
+                      "on-secondary-container": "#772926",
+                      "primary-fixed": "#ffdadb",
+                      "on-primary-fixed-variant": "#8d0f2f",
+                      "on-primary": "#ffffff",
+                      "surface-bright": "#fff8f7",
+                      "surface-tint": "#af2c44",
+                      "on-secondary-fixed": "#400204",
+                      "on-surface-variant": "#584142",
+                      "on-background": "#1e1b1b",
+                      "on-surface": "#1e1b1b",
+                      "surface-container-highest": "#e9e1e0",
+                      "secondary-fixed-dim": "#ffb3ad"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "section-gap": "48px",
+                      "container-padding-mobile": "20px",
+                      "gutter": "16px",
+                      "container-padding-desktop": "40px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "label-md": ["Heebo"],
+                      "display-lg": ["Heebo"],
+                      "headline-md": ["Heebo"],
+                      "body-lg": ["Heebo"],
+                      "label-sm": ["Heebo"],
+                      "headline-lg-mobile": ["Heebo"],
+                      "headline-lg": ["Heebo"],
+                      "body-md": ["Heebo"]
+              },
+              "fontSize": {
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "500"}],
+                      "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+            },
+          }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.background'); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .icon-fill { font-variation-settings: 'FILL' 1; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="text-on-background antialiased min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 shadow-sm bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-[0_4px_30px_rgba(216,75,97,0.08)]">
+<div class="flex justify-between items-center px-4 h-16 w-full max-w-7xl mx-auto">
+<button class="scale-95 active:scale-90 transition-transform duration-200 text-on-surface-variant hover:opacity-80">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<h1 class="font-headline-lg text-headline-lg-mobile text-primary tracking-tight">דייט נייט</h1>
+<button class="scale-95 active:scale-90 transition-transform duration-200 text-on-surface-variant hover:opacity-80">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 px-container-padding-mobile max-w-3xl mx-auto flex flex-col gap-section-gap">
+<!-- Profile Header Cluster -->
+<section class="flex flex-col items-center text-center gap-4">
+<div class="relative w-32 h-32 rounded-full shadow-[0_8px_40px_rgba(216,75,97,0.15)] overflow-hidden border-4 border-surface-container-lowest">
+<img alt="Profile Picture" class="w-full h-full object-cover" data-alt="A high-quality, professional headshot of an elegant young woman with a warm smile, set against a soft, creamy background. The lighting is soft and flattering, emphasizing a modern romantic aesthetic. The overall color palette is warm, featuring subtle rosy undertones that match a luxurious, minimalist app design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4KAS1k-pvCwBwCiA4mwUe_icNCdDZGF2e4WLg49trX5dPx1wW7llNPtZ-yRJFaC6NJnEtQgsFmYwUrp4YO9wsBr7nMSCATO8wxtfLP2NX_2udyUiL2vMdrNXA5RC1ByqheMN36i4XHUHCqSS8L7zmH0DYjW4ZuJONGgKCJ6ND8Z7j6qAKEqc-cLfymi8BNG2ojpxlvAoUi7MkA9lfNfC6XoYOCMVPpu4mTA5A8_XIrZwTdOiPceucCSNYpbIoOZG12LjA3aY6EBN5"/>
+</div>
+<div class="flex flex-col gap-1 items-center">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-background">אלכס כהן</h2>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 bg-secondary-fixed text-on-secondary-fixed-variant rounded-full font-label-sm text-label-sm shadow-sm">
+<span class="material-symbols-outlined text-[16px] icon-fill">star</span>
+                    Premium
+                </div>
+</div>
+</section>
+<!-- Date Preferences -->
+<section class="flex flex-col gap-4">
+<h3 class="font-headline-md text-headline-md text-on-surface">העדפות דייט</h3>
+<div class="p-6 bg-surface-container-lowest rounded-xl shadow-[0_4px_30px_rgba(216,75,97,0.04)] border border-surface-container flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant">תקציב מועדף</span>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-md text-label-md transition-colors">$$</button>
+<button class="px-4 py-2 rounded-full bg-secondary-container/30 text-on-secondary-container font-label-md text-label-md transition-colors border border-transparent">$$$</button>
+<button class="px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-md text-label-md transition-colors">$$$$</button>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label-md text-label-md text-on-surface-variant">אווירה</span>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full bg-secondary-container/30 text-on-secondary-container font-label-md text-label-md transition-colors border border-transparent">רומנטי</button>
+<button class="px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-md text-label-md transition-colors">ספונטני</button>
+<button class="px-4 py-2 rounded-full border border-outline-variant text-on-surface-variant font-label-md text-label-md transition-colors">הרפתקני</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Date History -->
+<section class="flex flex-col gap-4">
+<div class="flex justify-between items-end">
+<h3 class="font-headline-md text-headline-md text-on-surface">היסטוריית דייטים</h3>
+<button class="text-primary font-label-md text-label-md hover:opacity-80 transition-opacity">הצג הכל</button>
+</div>
+<div class="flex flex-col gap-gutter">
+<!-- History Card 1 -->
+<div class="flex items-center p-4 bg-surface-container-lowest rounded-xl shadow-[0_2px_15px_rgba(216,75,97,0.03)] border border-surface-container gap-4 active:scale-[0.98] transition-transform cursor-pointer">
+<div class="w-16 h-16 rounded-lg overflow-hidden shrink-0">
+<img alt="Restaurant" class="w-full h-full object-cover" data-alt="A dimly lit, high-end restaurant interior at night, exuding a romantic and intimate atmosphere. Warm ambient lighting from table candles and subtle wall sconces highlights the elegant table settings. The color palette is rich and moody, perfectly aligned with a sophisticated, luxurious date night aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNgEHBcDJize48WLb-8AfQxXG_vkz__m3HkhgY0RAWn9t4Tzdc8eFFuuSy8YlcekrIl9zVUjQOEyYxNmCig8xF779EPmtkuMlEvUYe-DrCUOouNFX3Z05BnomD8tUnegrxHJdqeKCiougMYxsOFzF181HgwdGp8-D4masl781WkuhUy2aNVhJV-tguMj9bjrtXS2blY35047Iq3LNbEC721MC6DbqV5y5MT5UfmqBNv6fhgGS6ll9YRHiSjH4Rp2mzGYpmIKdJJWKL"/>
+</div>
+<div class="flex flex-col flex-grow">
+<h4 class="font-label-md text-label-md text-on-surface">ארוחת ערב ב-Taizu</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">לפני שבועיים • תל אביב</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_left</span>
+</div>
+<!-- History Card 2 -->
+<div class="flex items-center p-4 bg-surface-container-lowest rounded-xl shadow-[0_2px_15px_rgba(216,75,97,0.03)] border border-surface-container gap-4 active:scale-[0.98] transition-transform cursor-pointer">
+<div class="w-16 h-16 rounded-lg overflow-hidden shrink-0">
+<img alt="Wine Tasting" class="w-full h-full object-cover" data-alt="A close-up view of two elegant crystal wine glasses on a rustic wooden table, softly illuminated by warm, golden hour sunlight. The background is softly blurred, showing a vineyard setting. The scene feels relaxed, romantic, and sophisticated, matching a premium modern minimalist design tone." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDlRVxuAnuz4YKc3w9irHxalnfR4m7cyndOmr1rkvIlhh9zwa5CEAB7fhLACp8b81wopordnTpA1drtg0-uWTgKbSoUHqiVVMT2Yh-tTlPKEw6tQlPn8A_xdWqeHn00Li8fmTA_wvb8Hsk0St2xzDMH60TECv4KEM53fN2efVZuP_6XPW0ZHWtQLHIhtMwC6EVNf0AgGz6r3KGQUfrcw2Ikde1eYSVBYT4dfMCs1WWPCBnsB73NWsh-p8XYqPDIK7ddBtnP2EOnjjo"/>
+</div>
+<div class="flex flex-col flex-grow">
+<h4 class="font-label-md text-label-md text-on-surface">טעימות יין ביקב</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">לפני חודש • זכרון יעקב</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_left</span>
+</div>
+</div>
+</section>
+<!-- Account Settings -->
+<section class="flex flex-col gap-4 mb-8">
+<h3 class="font-headline-md text-headline-md text-on-surface">הגדרות חשבון</h3>
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_30px_rgba(216,75,97,0.04)] border border-surface-container overflow-hidden">
+<button class="w-full flex items-center justify-between p-4 border-b border-surface-container hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined">notifications</span>
+<span class="font-label-md text-label-md">התראות</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_left</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 border-b border-surface-container hover:bg-surface-container-low transition-colors">
+<div class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined">payment</span>
+<span class="font-label-md text-label-md">אמצעי תשלום</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant">chevron_left</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors text-error">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label-md text-label-md">התנתק</span>
+</div>
+</button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 h-20 bg-surface/90 dark:bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(216,75,97,0.05)] md:hidden">
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-95 duration-300">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-label-md text-[10px] mt-1">Discovery</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-95 duration-300">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-md text-[10px] mt-1">AI Chat</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-95 duration-300">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-label-md text-[10px] mt-1">Saved</span>
+</button>
+<!-- Active Tab -->
+<button class="flex flex-col items-center justify-center text-primary font-bold bg-secondary-container/20 rounded-full px-5 py-2 active:scale-95 transition-all duration-300">
+<span class="material-symbols-outlined icon-fill" data-icon="person">person</span>
+<span class="font-label-md text-[10px] mt-1">Profile</span>
+</button>
+</nav>
+</body></html>

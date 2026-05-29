@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Date Details - Immersive</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f6f3f2",
+                        "on-tertiary-fixed": "#241a00",
+                        "background": "#fcf9f8",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#735c00",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "on-primary-fixed": "#400015",
+                        "tertiary-fixed": "#ffe088",
+                        "inverse-primary": "#ffb2be",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-container": "#ffb9c4",
+                        "on-secondary-container": "#67645d",
+                        "secondary-container": "#e7e2d9",
+                        "tertiary-container": "#cca830",
+                        "outline": "#877274",
+                        "primary": "#702336",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#eae7e7",
+                        "primary-fixed": "#ffd9de",
+                        "secondary": "#615e57",
+                        "primary-container": "#8e3a4d",
+                        "primary-fixed-dim": "#ffb2be",
+                        "surface-dim": "#dcd9d9",
+                        "surface-variant": "#e5e2e1",
+                        "inverse-surface": "#313030",
+                        "on-secondary-fixed": "#1d1b16",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "surface-container-highest": "#e5e2e1",
+                        "surface-container": "#f0eded",
+                        "secondary-fixed": "#e7e2d9",
+                        "secondary-fixed-dim": "#cbc6bd",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-surface": "#1c1b1b",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#fcf9f8",
+                        "on-tertiary-container": "#4f3e00",
+                        "on-surface-variant": "#544245",
+                        "on-primary-fixed-variant": "#7a2b3e",
+                        "on-secondary-fixed-variant": "#494640",
+                        "surface": "#fcf9f8",
+                        "outline-variant": "#d9c1c3",
+                        "on-background": "#1c1b1b",
+                        "surface-tint": "#984255"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "margin-desktop": "64px",
+                        "container-max": "1200px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["Heebo"],
+                        "label-sm": ["Heebo"],
+                        "headline-lg": ["Heebo"],
+                        "label-md": ["Heebo"],
+                        "headline-md": ["Heebo"],
+                        "headline-lg-mobile": ["Heebo"],
+                        "body-md": ["Heebo"],
+                        "body-lg": ["Heebo"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Heebo', sans-serif; }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .scrolly-image {
+            height: 70vh;
+            object-fit: cover;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            z-index: -1;
+        }
+        .step-card {
+            margin-top: -10vh;
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased pb-24">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-sm dark:shadow-none flex flex-row-reverse justify-between items-center px-margin-mobile md:px-margin-desktop h-16">
+<button class="text-on-surface-variant hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">arrow_forward</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">DateNight</h1>
+<div class="w-6"></div> <!-- Spacer for center alignment -->
+</header>
+<!-- Hero Section / First Stop -->
+<section class="relative w-full">
+<img alt="Romantic dinner setting" class="scrolly-image" data-alt="A warm, inviting upscale restaurant interior at twilight. Soft, golden ambient lighting glows from small table lamps and overhead pendant fixtures, casting romantic shadows across white linen tablecloths and polished wine glasses. The atmosphere is intimate and sophisticated, reflecting a modern minimalist aesthetic with subtle rosewood and dark wood accents. The scene is shot with a shallow depth of field, emphasizing the elegant table setting while the background softly blurs." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsFH-K1qR25HgtM3PM39VO1gFHKEWE5Pzw3s4a7g0jdfaQmoHRiht-Ts0LWBZA1UZzmhA8SyJyHFA20Th67TpSM8c5KPaH8nNINwdp4pnPcueNWm7SLeDZp3-5M-GOHhTbcEzBCMeDfvb-j4yJdbsrzPQXqUrWmFXzGjjMBK8qRubsjPubBJ1-h23CGYWXGtb4DuPemcNYVm69PL6w_0yIa6QNyGIX0Q8NnyfKIxytFS99xmapi3W4aTejAY0Fa33wKp7VrbJCWPM5"/>
+<div class="step-card max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="glass-panel rounded-xl p-6 shadow-[0_4px_24px_rgba(112,35,54,0.08)]">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="inline-block bg-tertiary-container/20 text-on-tertiary-container font-label-sm text-label-sm px-3 py-1 rounded-full mb-2">עצירה ראשונה</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary-container">ארוחת ערב אינטימית ב"שילה"</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">רחוב בן יהודה 182, תל אביב</p>
+</div>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">favorite</span>
+</button>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6 leading-relaxed">
+                    מסעדת שף המציעה חוויה קולינרית מוקפדת עם דגש על פירות ים ודגים טריים. האווירה רומנטית ותוססת, מושלמת לפתיחת הערב. מומלץ להזמין את מנת סשימי הטונה המפורסמת שלהם.
+                </p>
+<div class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
+<span class="bg-surface-container text-on-surface font-label-md text-label-md px-4 py-2 rounded-lg whitespace-nowrap border border-outline-variant/30 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">restaurant</span> יוקרתי
+                    </span>
+<span class="bg-surface-container text-on-surface font-label-md text-label-md px-4 py-2 rounded-lg whitespace-nowrap border border-outline-variant/30 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">wine_bar</span> תפריט יין עשיר
+                    </span>
+<span class="bg-surface-container text-on-surface font-label-md text-label-md px-4 py-2 rounded-lg whitespace-nowrap border border-outline-variant/30 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">attach_money</span> $$$
+                    </span>
+</div>
+<div class="mt-6 flex gap-4">
+<button class="flex-1 bg-surface-container-high text-on-surface hover:bg-surface-variant transition-colors py-3 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">call</span> התקשר
+                    </button>
+<button class="flex-1 bg-surface-container-high text-on-surface hover:bg-surface-variant transition-colors py-3 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">map</span> נווט
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Interlude -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12">
+<div class="flex items-center gap-4 mb-6 relative">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center z-10 relative">
+<span class="material-symbols-outlined">directions_walk</span>
+</div>
+<div class="absolute right-6 top-1/2 -translate-y-1/2 w-full h-[2px] bg-gradient-to-l from-primary/30 to-transparent z-0"></div>
+<div class="bg-surface-container-low px-4 py-2 rounded-lg border border-outline-variant/50 relative z-10">
+<p class="font-label-md text-label-md text-on-surface">הליכה קצרה של 10 דקות לאורך הים</p>
+</div>
+</div>
+<div class="h-48 w-full rounded-xl overflow-hidden shadow-sm relative group cursor-pointer">
+<img alt="Map preview" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A stylized, modern digital map interface displaying a coastal city route in a light mode aesthetic. The map features minimal, clean lines with soft cream and pastel background tones. A distinct, glowing rosewood path connects two destination pins along a simplified coastline. The overall feeling is sleek, intuitive, and romantically stylized, avoiding cluttered street names in favor of a clean, high-end navigational experience." data-location="Tel Aviv" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJt7K1U2-2WCR2K8sA8APTSiBo4b9F9NWsuFp5b5yBH0g9x748SIIQdFNanBNHHpfedqRcIYGgS-V2vzlFq0sOt6j5v_yEmxAefOxWp6rdT_W53nrduvPAdG1dFnfwcuxTts04f8hAasSRDuIm2-mVDuEeUj8-DQMulkxKozBhZXFoWkfnJbGtyTWmrWDV2G45f8lln2uNbTj8e4RkDZh6wI1oFgvJkJjNdcgCohrIXRioL2Y4SxqZOTAM6sD2_NTuCwTrujC9oSWw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-4">
+<span class="text-white font-label-md text-label-md flex items-center gap-2">
+<span class="material-symbols-outlined">open_in_full</span> לחץ למפה מלאה
+                </span>
+</div>
+</div>
+</section>
+<!-- Second Stop -->
+<section class="relative w-full pb-20">
+<img alt="Cocktail bar" class="scrolly-image" data-alt="A sophisticated, dimly lit speakeasy cocktail bar. The scene focuses on a polished dark mahogany bar counter with two meticulously crafted, colorful cocktails catching a subtle spotlight. The background is a beautifully blurred bokeh of glowing amber bottles and soft candlelight. The mood is intimate, exclusive, and classically romantic, utilizing deep shadows and rich, warm golden and rosewood color tones to create a premium, high-end atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtWm2-OR5tFeyXFr9Gg3l3Hadsp4InfhbM2ZXJ9puwdqnL5hlanUMMlAiWscrHzWSH3mjYVNfCIthEibVBPOJiAZdP-CYWCudPGlwIzGcwz10HeaXa1CQVVyHGDgf6A3lKFDHqGdvhysJSpNEPYvqtQ_BrWgVQ50Cuuv1fOm9WbaBiBWM-odqzfV1FXP17yBwJp74zMAut8nuS2MZw2aRE6ASj0ak09R2UHkKLvr4RYIikFQLfIEMyp8hnTaimTY_fI92RA2UQf1bi" style="height: 60vh;"/>
+<div class="step-card max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="glass-panel rounded-xl p-6 shadow-[0_4px_24px_rgba(112,35,54,0.08)]">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="inline-block bg-tertiary-container/20 text-on-tertiary-container font-label-sm text-label-sm px-3 py-1 rounded-full mb-2">עצירה שנייה</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary-container">קוקטיילים ב"אימפריאל"</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">רחוב הירקון 66, תל אביב</p>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface mb-6 leading-relaxed">
+                    בר הקוקטיילים המוערך ביותר בעיר. חלל אינטימי המעוצב בסגנון קולוניאלי, עם קוקטיילים יצירתיים המוכנים על ידי מיקסולוגים מומחים. מושלם לשיחה עמוקה באווירה ייחודית.
+                </p>
+<div class="mt-6 flex gap-4">
+<button class="flex-1 bg-surface-container-high text-on-surface hover:bg-surface-variant transition-colors py-3 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">local_bar</span> תפריט קוקטיילים
+                    </button>
+<button class="flex-1 bg-surface-container-high text-on-surface hover:bg-surface-variant transition-colors py-3 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">map</span> נווט
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Nav Bar -->
+<nav class="fixed bottom-0 left-0 w-full flex flex-row-reverse justify-around items-center py-3 px-4 bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-md shadow-[0_-4px_12px_rgba(142,58,77,0.05)] rounded-t-xl z-50 md:hidden">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-transform duration-300 active:scale-90" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-label-sm text-label-sm mt-1">גילוי</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-transform duration-300 active:scale-90" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-sm text-label-sm mt-1">צ'אט AI</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary font-bold transition-transform duration-300 active:scale-90" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-label-sm text-label-sm mt-1">שמורים</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-transform duration-300 active:scale-90" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-sm text-label-sm mt-1">פרופיל</span>
+</a>
+</nav>
+</body></html>

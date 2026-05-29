@@ -1,0 +1,19 @@
+name = "datenight-ai-gateway"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+
+# Secrets (never put real keys here — use `wrangler secret put <NAME>`):
+#   CEREBRAS_KEY   — https://cloud.cerebras.ai/
+#   GROQ_KEY       — https://console.groq.com/
+#   GOOGLE_AI_KEY  — https://aistudio.google.com/app/apikey
+#   OPENROUTER_KEY — https://openrouter.ai/keys
+#
+# Setup steps:
+#   1. npm install
+#   2. wrangler login
+#   3. npm run secret:cerebras   (paste key when prompted)
+#   4. npm run secret:groq
+#   5. npm run secret:google
+#   6. npm run secret:openrouter
+#   7. npm run deploy
+#   8. Copy the *.workers.dev URL → VITE_AI_GATEWAY_URL in your .env
